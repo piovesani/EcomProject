@@ -1,15 +1,17 @@
 import './App.css';
 import { Container } from './components/layout/Container';
 import { Header } from './components/layout/Header';
-import { Top } from './components/layout/TopPage';
+import { TopPage } from './components/layout/TopPage';
 
 export const App = () => {
   return (
+    <>
+      <TopPage />
       <Container>
-        <Top />
         <Header />
-        <p>HELLO WORLD!</p>
+        <p>...</p>
       </Container>
+    </>
   );
 }
 
